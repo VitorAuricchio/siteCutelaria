@@ -1,0 +1,23 @@
+<!doctype html>
+
+<html lang ="pt-br">
+
+<head>
+	<title> TÍTULO DO SITE </title>
+	<meta charset="utf-8">
+</head>
+<body style="background-color:COR DE FUNDO";>
+
+		<h1 style="color:COR TÍTULO";>TÍTULO</h1>
+	<br>
+	<center>
+		<img src="PASTA/ARQUIVO.PROPRIEDADE"; height="ALTURA" width="LARGURA" title="TÍTULO" alt="DESCRIÇÃO">
+		<p><h2 style="color:COR TEXTO";> TEXTO <a href ="REFERÊNCIA">TEXTO COM REFERÊNCIA </a> TEXTO </h2> </p>
+		<p> <h3 style="color:COR TEXTO";> TEXTO </h3> </p>
+	</center>
+</body>
+
+<footer>
+</footer>
+
+</html>

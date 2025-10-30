@@ -1,0 +1,122 @@
+*{
+	margin: 0;
+	padding: 0;
+	border: 0;
+}
+body{
+	background-color:gray;
+}
+.bodywhite{
+	background-color:white;
+}
+#topo{
+	background-color:white;
+	width: 100%;
+	height: 50px;
+}
+#fundo{
+	text-align:center;
+	height: 560px;
+	width: 100%;
+	opacity: 95%;
+}
+#fts{
+	text-align:center;
+	height: 60%;
+	width: 100%;
+	opacity: 95%;
+}
+a{
+	color: black;
+}
+.cima{
+	font-size: 20px;
+	position: absolute;
+	top: 13px;
+}
+a:hover{
+	color: cyan;
+}
+a:active{
+	color: black;
+}
+#paginainicial{
+	position: absolute;
+	right: 335px;
+	top: 16px;
+}
+#sobre{
+	position: absolute;
+	right: 265px;
+	top: 16px;
+}
+#galeria{
+	position: absolute;
+	right: 185px;
+	top: 16px;
+}
+#workplace{ 
+	position: absolute;
+	left: 63px;
+	top: 10px;
+}
+#ig{
+	position: absolute;
+	left: 100px;
+	top: 16px;
+}
+#cutelaria{
+	position: absolute;
+	left: 130px;
+	top: 10px;
+}
+#email{
+	position: absolute;
+	left: 30px;
+	top: 15px;
+}
+p{
+	text-align: justify;
+	position: absolute;
+	top: 270px;
+	left: 600px;
+	right: 140px;
+}
+#arsenal{
+	position: absolute;
+	top: 75px;
+	right: 800px;
+	border: 2px ridge lightgray;
+	border-radius: 5px 5px 5px 5px;
+	box-shadow: 7px 10px 15px lightgray;
+}
+.bloco{
+	width: 100%;
+	margin: auto;
+	position: relative;
+	color: white;
+}
+.bloco img{
+	width: 100%
+}
+.centro{
+	position: absolute;
+	bottom: 100px;
+	left: 40px;
+	text-align: justify;
+	padding: 10px;
+	font-size: 90px;
+	font-weight: bold;
+	font-family: 'PT Serif', serif;
+	text-shadow: 10px 10px 10px #262525;
+}
+#eai{
+	text-align:center;
+	position: absolute;
+	top: 130px;
+	font-size: 80px;
+	font-family: 'PT Serif', serif;
+}
+#textvit{
+	font-family: 'PT Serif', serif;
+}
